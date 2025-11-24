@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Agency Sierra Leone - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">FASL</div>
+                    <div class="logo-text">Football Agency Sierra Leone</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="players.html">Players</a></li>
+                        <li><a href="matches.html">Matches</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Football Agency Sierra Leone</h1>
+            <p>Developing the next generation of football talent</p>
+            <a href="contact.html" class="btn">Join Our Agency</a>
+        </div>
+    </section>
+
+    <!-- Home Page Content -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Latest Updates</h2>
+            <div class="news-highlights">
+                <div class="card fade-in">
+                    <h3>News</h3>
+                    <ul class="news-list">
+                        <li>New signing: John Kamara joins European club</li>
+                        <li>Upcoming trials scheduled for next month</li>
+                        <li>Youth development program launched</li>
+                        <li>Partnership with international scouts confirmed</li>
+                        <li>Football clinic for underprivileged youth</li>
+                    </ul>
+                </div>
+                <div class="card fade-in">
+                    <h3>Highlights</h3>
+                    <ul class="highlights-list">
+                        <li>Mohamed Bangura - 15 goals this season</li>
+                        <li>Ibrahim Sesay - Best defender award</li>
+                        <li>Kadija Conteh - Rising star in women's football</li>
+                        <li>Alusine Koroma - International debut</li>
+                        <li>Team wins regional championship</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Football Agency Sierra Leone is dedicated to developing football talent and creating opportunities for players to succeed at national and international levels.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="players.html">Players</a></li>
+                        <li><a href="matches.html">Matches</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Players</h3>
+                    <ul class="footer-links">
+                        <li><a href="players.html">Mohamed Bangura</a></li>
+                        <li><a href="players.html">Ibrahim Sesay</a></li>
+                        <li><a href="players.html">Kadija Conteh</a></li>
+                        <li><a href="players.html">Alusine Koroma</a></li>
+                        <li><a href="players.html">John Kamara</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Football Avenue, Freetown</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+232 25 123 456</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@footballagency.sl</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Football Agency Sierra Leone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOnScroll = function() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.style.opacity = 1;
+                        element.style.transform = 'translateY(0)';
+                    }
+                });
+            };
+            
+            fadeElements.forEach(element => {
+                element.style.opacity = 0;
+                element.style.transform = 'translateY(20px)';
+                element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            });
+            
+            window.addEventListener('scroll', fadeInOnScroll);
+            fadeInOnScroll();
+        });
+    </script>
+</body>
+</html>
